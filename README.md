@@ -52,7 +52,7 @@ scripts/
   ext1_downtime/        延伸一：停機時間消融實驗
     d1_exp.sh           v0–v3 × stop / pre-copy / post-copy × 10 次
     bdaemon.sh, brecv.sh  B 上的常駐接收端（v3 用）
-  ext3_tcp/             延伸三：TCP 連線可靠度
+  ext3_tcp/             延伸二：TCP 連線可靠度
     bside.sh            B 端：建網路、擋封包（guard）、還原、放行
     d3_diag*.sh         三輪診斷實驗（含 tcpdump 封包紀錄）
   demo/
